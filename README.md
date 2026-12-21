@@ -1,2 +1,9 @@
 # data-portfolio
-UK public data analysis, notes, charts and policy briefs
+Hi, I'm Narmin Guliyeva. 
+
+Short analysis projects using UK public data.
+
+## Projects
+| Project | Question | Status |
+| --- | --- | --- |
+| UK unemployment | Did unemployment really fall to 4.7%? | In progress |
