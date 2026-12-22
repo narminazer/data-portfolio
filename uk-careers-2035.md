@@ -1,6 +1,6 @@
 # Which UK careers are expected to grow or shrink by 2035?
 
-![Bar chart of expected change in UK jobs by family, 2025 to 2035](careers-2035-chart.png)
+![Bar chart of expected change in UK jobs by family, 2025 to 2035](careers-2035-chart.png)*Chart shows the three fastest-growing and three fastest-shrinking of 26 job families, plus culture, media and sports, and the UK average.*
 
 ## Findings
 
